@@ -392,6 +392,153 @@ hr {
     }
 }
 
+/* =====================================
+   FINAL OVERRIDES - OUTFITS, PHOTOS,
+   ALERTS AND DATE PICKERS
+   ===================================== */
+
+/* ALL INFO, SUCCESS, WARNING AND ERROR BOXES */
+.stApp [data-testid="stAlert"],
+.stApp [data-testid="stAlert"] > div,
+.stApp [role="alert"] {
+    background: #FFF0F1 !important;
+    background-color: #FFF0F1 !important;
+    color: #49383F !important;
+    border: 1px solid #E8D6D8 !important;
+    border-radius: 15px !important;
+    box-shadow: none !important;
+}
+
+.stApp [data-testid="stAlert"] *,
+.stApp [role="alert"] * {
+    color: #49383F !important;
+    -webkit-text-fill-color: #49383F !important;
+}
+
+/* SUCCESS MESSAGES */
+.stApp [data-testid="stAlert"][kind="success"] {
+    background: #EDF4EE !important;
+    border-color: #C9DDCE !important;
+}
+
+/* WARNING MESSAGES */
+.stApp [data-testid="stAlert"][kind="warning"] {
+    background: #FFF3DF !important;
+}
+
+/* ERROR MESSAGES */
+.stApp [data-testid="stAlert"][kind="error"] {
+    background: #FCEBEC !important;
+}
+
+/* EMPTY STATE AND MESSAGE CONTAINERS */
+.stApp [data-testid="stEmptyState"],
+.stApp [data-testid="stNotificationContent"],
+.stApp [data-testid="stAlertContentInfo"],
+.stApp [data-testid="stAlertContentSuccess"] {
+    background: #FFF0F1 !important;
+    color: #49383F !important;
+    border-radius: 15px !important;
+}
+
+.stApp [data-testid="stEmptyState"] *,
+.stApp [data-testid="stNotificationContent"] * {
+    color: #49383F !important;
+}
+
+/* DATE INPUT FIELD */
+.stApp [data-testid="stDateInput"] input {
+    background: #FFFAF7 !important;
+    background-color: #FFFAF7 !important;
+    color: #49383F !important;
+    -webkit-text-fill-color: #49383F !important;
+    border: 1px solid #E8D6D8 !important;
+    border-radius: 12px !important;
+    color-scheme: light !important;
+}
+
+/* DATE PICKER CALENDAR POPUP */
+[data-baseweb="calendar"],
+[data-baseweb="datepicker"],
+[data-baseweb="popover"] [data-baseweb="calendar"] {
+    background: #FFFAF7 !important;
+    color: #49383F !important;
+}
+
+/* CALENDAR MONTH AND YEAR */
+[data-baseweb="calendar"] *,
+[data-baseweb="datepicker"] * {
+    color: #49383F !important;
+}
+
+/* CALENDAR DAY BUTTONS */
+[data-baseweb="calendar"] button {
+    background: #FFFAF7 !important;
+    color: #49383F !important;
+    border-radius: 8px !important;
+}
+
+/* SELECTED DATE */
+[data-baseweb="calendar"] button[aria-selected="true"] {
+    background: #BD7885 !important;
+    color: #FFFFFF !important;
+}
+
+/* HOVER DATE */
+[data-baseweb="calendar"] button:hover {
+    background: #F2DFE2 !important;
+    color: #49383F !important;
+}
+
+/* CALENDAR POPOVER */
+[data-baseweb="popover"] > div {
+    background: #FFFAF7 !important;
+    border: 1px solid #E8D6D8 !important;
+    border-radius: 14px !important;
+}
+
+/* PHOTO UPLOADER */
+.stApp [data-testid="stFileUploader"],
+.stApp [data-testid="stFileUploader"] section,
+.stApp [data-testid="stFileUploader"] section > div {
+    background: #FFFAF7 !important;
+    color: #49383F !important;
+}
+
+.stApp [data-testid="stFileUploader"] section {
+    border: 1px dashed #BD7885 !important;
+    border-radius: 15px !important;
+}
+
+.stApp [data-testid="stFileUploader"] p,
+.stApp [data-testid="stFileUploader"] span,
+.stApp [data-testid="stFileUploader"] small {
+    color: #725B63 !important;
+    -webkit-text-fill-color: #725B63 !important;
+}
+
+/* OUTFIT PLANNER AND PHOTO PAGE EXPANDERS */
+.stApp [data-testid="stExpander"],
+.stApp [data-testid="stExpander"] details,
+.stApp [data-testid="stExpander"] summary {
+    background: #FFFAF7 !important;
+    color: #49383F !important;
+    border-color: #E8D6D8 !important;
+}
+
+/* GENERAL TEXT READABILITY */
+.stApp [data-testid="stMarkdownContainer"] p,
+.stApp [data-testid="stMarkdownContainer"] span {
+    color: #49383F;
+}
+
+/* REMOVE UNWANTED DARK SHADOWS */
+.stApp [data-testid="stAlert"],
+.stApp [data-testid="stFileUploader"],
+.stApp [data-testid="stExpander"] {
+    box-shadow: none !important;
+}
+
 </style>
 """, unsafe_allow_html=True)
 
