@@ -163,6 +163,86 @@ div[data-testid="stMetric"] {
     box-shadow: 0 0 0 2px #f2dfe2 !important;
 }
 
+/* ===== MAIN CHARACTER: COMPLETE INPUT COLOUR FIX ===== */
+
+/* All text input fields */
+.stApp input,
+.stApp textarea,
+[data-baseweb="input"] input,
+[data-baseweb="textarea"] textarea {
+    background-color: #fffaf7 !important;
+    color: #49383f !important;
+    -webkit-text-fill-color: #49383f !important;
+    border: 1px solid #e5cdd1 !important;
+    border-radius: 12px !important;
+    caret-color: #bd7885 !important;
+}
+
+/* Placeholder text - make it readable */
+.stApp input::placeholder,
+.stApp textarea::placeholder {
+    color: #9b7e85 !important;
+    -webkit-text-fill-color: #9b7e85 !important;
+    opacity: 1 !important;
+}
+
+/* Labels above text boxes */
+.stApp [data-testid="stWidgetLabel"] p,
+.stApp [data-testid="stWidgetLabel"] label,
+.stApp label {
+    color: #49383f !important;
+    font-weight: 600 !important;
+}
+
+/* Date input */
+[data-testid="stDateInput"] input {
+    background: #fffaf7 !important;
+    color: #49383f !important;
+    -webkit-text-fill-color: #49383f !important;
+}
+
+/* Dropdowns */
+[data-baseweb="select"] > div {
+    background-color: #fffaf7 !important;
+    color: #49383f !important;
+    border-color: #e5cdd1 !important;
+}
+
+[data-baseweb="select"] input {
+    color: #49383f !important;
+    -webkit-text-fill-color: #49383f !important;
+}
+
+/* Dropdown menu options */
+[data-baseweb="popover"],
+[data-baseweb="menu"],
+[data-baseweb="menu"] li {
+    background-color: #fffaf7 !important;
+    color: #49383f !important;
+}
+
+/* Form containers */
+[data-testid="stForm"] {
+    background: #fffaf7 !important;
+    border: 1px solid #ead8d8 !important;
+    border-radius: 20px !important;
+}
+
+/* Help text and captions */
+.stApp small,
+.stApp [data-testid="stCaptionContainer"] p,
+.stApp [data-testid="stHelp"] {
+    color: #725b63 !important;
+}
+
+/* Focus effect */
+.stApp input:focus,
+.stApp textarea:focus {
+    border: 1px solid #bd7885 !important;
+    box-shadow: 0 0 0 2px #f2dfe2 !important;
+    outline: none !important;
+}
+
 </style>
 """, unsafe_allow_html=True)
 
