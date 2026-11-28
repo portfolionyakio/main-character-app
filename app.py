@@ -102,6 +102,67 @@ div[data-testid="stMetric"] {
     color: #88777d;
     font-size: .9rem;
 }
+
+/* FIX DARK INPUT FIELDS */
+
+[data-testid="stWidgetLabel"] p,
+[data-testid="stWidgetLabel"] label {
+    color: #49383f !important;
+    font-weight: 600 !important;
+}
+
+/* Text boxes */
+[data-testid="stTextInput"] input,
+[data-testid="stTextArea"] textarea,
+[data-testid="stDateInput"] input,
+[data-testid="stNumberInput"] input {
+    background-color: #fffdfb !important;
+    color: #49383f !important;
+    border: 1px solid #e8d6d8 !important;
+    border-radius: 12px !important;
+    caret-color: #bd7885 !important;
+}
+
+/* Select menus */
+[data-testid="stSelectbox"] [data-baseweb="select"] > div,
+[data-testid="stMultiSelect"] [data-baseweb="select"] > div {
+    background-color: #fffdfb !important;
+    color: #49383f !important;
+    border-color: #e8d6d8 !important;
+}
+
+/* Placeholder text */
+[data-testid="stTextInput"] input::placeholder,
+[data-testid="stTextArea"] textarea::placeholder {
+    color: #a79598 !important;
+    opacity: 1 !important;
+}
+
+/* Form background */
+[data-testid="stForm"] {
+    background-color: #fffaf7 !important;
+    border: 1px solid #ead8d8 !important;
+    border-radius: 20px !important;
+}
+
+/* Form labels and descriptions */
+[data-testid="stMarkdownContainer"] p,
+[data-testid="stCaptionContainer"] p {
+    color: #49383f;
+}
+
+/* Calendar icon and date controls */
+[data-testid="stDateInput"] button {
+    color: #bd7885 !important;
+}
+
+/* Text area focus */
+[data-testid="stTextArea"] textarea:focus,
+[data-testid="stTextInput"] input:focus {
+    border: 1px solid #bd7885 !important;
+    box-shadow: 0 0 0 2px #f2dfe2 !important;
+}
+
 </style>
 """, unsafe_allow_html=True)
 
