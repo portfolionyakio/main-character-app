@@ -243,6 +243,131 @@ div[data-testid="stMetric"] {
     outline: none !important;
 }
 
+/* ==================================
+   MAIN CHARACTER - GLOBAL THEME FIX
+   ================================== */
+
+.stApp {
+    background: #fffaf7 !important;
+    color: #49383f !important;
+}
+
+/* All labels */
+.stApp label,
+.stApp [data-testid="stWidgetLabel"],
+.stApp [data-testid="stWidgetLabel"] p {
+    color: #49383f !important;
+}
+
+/* All input fields */
+.stApp input,
+.stApp textarea,
+.stApp [data-baseweb="input"] input,
+.stApp [data-baseweb="textarea"] textarea {
+    background: #fffaf7 !important;
+    color: #49383f !important;
+    -webkit-text-fill-color: #49383f !important;
+    border-color: #e5cdd1 !important;
+    border-radius: 12px !important;
+}
+
+/* All placeholders */
+.stApp input::placeholder,
+.stApp textarea::placeholder {
+    color: #9b7e85 !important;
+    -webkit-text-fill-color: #9b7e85 !important;
+    opacity: 1 !important;
+}
+
+/* Dropdowns */
+.stApp [data-baseweb="select"] > div {
+    background: #fffaf7 !important;
+    color: #49383f !important;
+    border-color: #e5cdd1 !important;
+}
+
+/* Dropdown menus */
+[data-baseweb="popover"],
+[data-baseweb="menu"] {
+    background: #fffaf7 !important;
+    color: #49383f !important;
+}
+
+/* Date picker */
+.stApp [data-testid="stDateInput"] input {
+    background: #fffaf7 !important;
+    color: #49383f !important;
+}
+
+/* Photo uploader */
+.stApp [data-testid="stFileUploader"] section {
+    background: #fffaf7 !important;
+    border: 1px dashed #bd7885 !important;
+    border-radius: 16px !important;
+}
+
+.stApp [data-testid="stFileUploader"] button {
+    background: #f2dfe2 !important;
+    color: #49383f !important;
+    border: 1px solid #bd7885 !important;
+    border-radius: 10px !important;
+}
+
+.stApp [data-testid="stFileUploader"] p,
+.stApp [data-testid="stFileUploader"] small,
+.stApp [data-testid="stFileUploader"] span {
+    color: #725b63 !important;
+}
+
+/* All forms */
+.stApp [data-testid="stForm"] {
+    background: #fffaf7 !important;
+    border: 1px solid #ead8d8 !important;
+    border-radius: 18px !important;
+}
+
+/* All buttons */
+.stApp button[kind="primary"],
+.stApp button[kind="secondary"] {
+    border-radius: 12px !important;
+}
+
+/* Main buttons */
+.stApp div.stButton > button,
+.stApp div.stFormSubmitButton > button {
+    background: #bd7885 !important;
+    color: #ffffff !important;
+    border: 1px solid #bd7885 !important;
+}
+
+/* Checkboxes */
+.stApp [data-testid="stCheckbox"] label {
+    color: #49383f !important;
+}
+
+/* Captions and helper text */
+.stApp [data-testid="stCaptionContainer"],
+.stApp [data-testid="stCaptionContainer"] p {
+    color: #725b63 !important;
+}
+
+/* Focus effect */
+.stApp input:focus,
+.stApp textarea:focus {
+    border-color: #bd7885 !important;
+    box-shadow: 0 0 0 2px #f2dfe2 !important;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background: #f2dfe2 !important;
+}
+
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] label {
+    color: #49383f !important;
+}
+
 </style>
 """, unsafe_allow_html=True)
 
